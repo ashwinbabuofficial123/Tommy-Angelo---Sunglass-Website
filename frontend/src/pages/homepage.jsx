@@ -1,7 +1,5 @@
 import "../css/homepage.css";
 import raybanlogo from "../assets/rayban-logo.png";
-import gradiantfooter from "../assets/images/Gradiant.png";
-import logo from "../assets/Logo.png";
 import metalogo from "../assets/meta.png";
 import info1 from "../assets/info(1).png";
 import info2 from "../assets/info(2).png";
@@ -17,7 +15,7 @@ import oakleycover from "../assets/images/Oakley.webp";
 import guccicover from "../assets/images/gucci.png";
 import raybanSide from "../assets/images/RaybanSide.png";
 import LoginCard from "../components/loginCard";
-import brandLogo from "../assets/images/brandlogo.png";
+import brandLogo from "../assets/images/brandLogo.png";
 import heroImage from "../assets/images/HeroImage.png";
 import heroRes from "../assets/images/ResponsiveImage.png";
 import Button from "../components/button";
