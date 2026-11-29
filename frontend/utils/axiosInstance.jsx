@@ -1,8 +1,8 @@
 import axios from "axios";
 
 const axiosInstance = axios.create({
-  baseURL: "http://localhost:3000",
-  timeout: 4000,
+  baseURL: import.meta.env.VITE_API_URL,
+  timeout: 60000,
 });
 axiosInstance.interceptors.request.use((config) => {
   const token = localStorage.getItem("token");
